@@ -11,3 +11,4 @@ Mamy dostępny zbiór punktów w przestrzeni, które muszą zostać sklasteryzow
 * outliers - punkty, które nie są osiągalne z żadnego innego
 
 Ideą jest formowanie klastrów zawierających punkt core i wszystkie punkty, które są z niego osiągalne. W ten sposób bazując na początkowym zbiorze punktów można podzielić je na parę klastrów.
+Klaster zawiera przynajmniej jeden punkt core, a punkty nie będące core points są brzegiem tego klastra, gdyż nie można z nich osiągnąć do osiągnięcia dalszych punktów.
