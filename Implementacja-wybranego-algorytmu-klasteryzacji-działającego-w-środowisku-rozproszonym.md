@@ -9,3 +9,5 @@ Mamy dostępny zbiór punktów w przestrzeni, które muszą zostać sklasteryzow
 * core points - punkty, z których minPts innych punktów znajduje się w odległości ε od tych punktów i wszystkie są one bezpośrednio osiągalne.
 * punkty osiągalne - dany punkt q jest osiągalny od punktu p, jeśli istnieje ścieżka od punktu p do q: p_1,...,p_n, gdzie p_1=p i p_n=q, gdzie punkt p_i+1 jest osiągalny od punktu p_i.
 * outliers - punkty, które nie są osiągalne z żadnego innego
+
+Ideą jest formowanie klastrów zawierających punkt core i wszystkie punkty, które są z niego osiągalne. W ten sposób bazując na początkowym zbiorze punktów można podzielić je na parę klastrów.
