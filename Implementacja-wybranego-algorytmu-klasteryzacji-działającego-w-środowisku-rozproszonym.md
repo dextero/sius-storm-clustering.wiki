@@ -5,4 +5,7 @@ Jest to jeden z bardziej popularnych algorytmów, który w porównaniu z algoryt
 ![comparison](http://i.imgur.com/vrNBzJd.png)
 
 Schemat działania algorytmu:
-Mamy dostępny zbiór punktów w przestrzeni 
+Mamy dostępny zbiór punktów w przestrzeni, które muszą zostać sklasteryzowane. Punkty są przypisywane do określonych kategorii:
+* core points - punkty, z których minPts innych punktów znajduje się w odległości ε od tych punktów i wszystkie są one bezpośrednio osiągalne.
+* punkty osiągalne - dany punkt q jest osiągalny od punktu p, jeśli istnieje ścieżka od punktu p do q: p_1,...,p_n, gdzie p_1=p i p_n=q, gdzie punkt p_i+1 jest osiągalny od punktu p_i.
+* outliers - punkty, które nie są osiągalne z żadnego innego
