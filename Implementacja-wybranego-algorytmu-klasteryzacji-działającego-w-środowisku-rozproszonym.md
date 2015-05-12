@@ -1,4 +1,3 @@
-# Wizja systemu
 Celem projektu jest stworzenie implementacji wybranego algorytmu klasteryzacji z wykorzystaniem Apache Storm - systemu do realizacji obliczeń w środowisku rozproszonym.
 
 Wybranym przez nas algorytmem klasteryzacji jest [DBSCAN](http://en.wikipedia.org/wiki/DBSCAN)
