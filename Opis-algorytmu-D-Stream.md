@@ -31,6 +31,10 @@ Jeśli grid g jest gęsty, to wśród wszystkich sąsiadów tego grida szukamy t
 * Jeśli g jest oznaczony jako NO_CLASS to zostaje oznaczony jako dodany do klastra grida h. 
 * Jeśli g znajduje się w klastrze c, a c jest większy od klastra grida h, to elementy klastra, w którym znajduje się grid h, są dodawane do klastra lub odwrotnie.
 
-Jeśli grid he nie jest gęsty, a jest transitional, to
+Jeśli grid h nie jest gęsty, a jest transitional, to:
+* Jeśli g jest oznaczony jako NO_CLASS i jeśli dodamy grid g do klastra, w którym znajduje się h i grid g będzie wtedy klastrem zewnętrznym, to wtedy dodajemy grid g do klastra z gridem h.
+* Jeśli g znajduje się w klastrze c i rozmiar klastra c jest większy niż rozmiar klastra z gridem h, to przenosimy tego grida h do klasta c
+
+Jeśli g jest gridem transitional to postępujemy jeszcze inaczej, bo przeszukujemy wszystkie sąsiednie klastry gridu g i znajdując największy klaster, który jeśli po przyłączeniu do niego gridu g, ten grid byłby gridem zewnętrznym, to oznaczamy, że grid g nleży do tego klastra.
 
 
