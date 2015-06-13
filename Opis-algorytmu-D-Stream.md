@@ -5,7 +5,9 @@ Na początku działania algorytmu tworzona jest lista gridów zwanych density gr
 Jeśli dany grid ma wystarczająco dużą gęstość, trafia do określonego klastra, pozostałe, nieprzydzielone z powodu zbyt małej gęstości grid są oznaczane jako NO_CLASS. Grid może zostać także usunięty z klastra, jeśli po otrzymaniu nowych danych jego gęstość będzie zbyt mała. Gridy będące blisko siebie 
 
 W algorytmie D-Stream można wydzielić dwie ważne części klasteryzacji: **initial clustering** i **adjust clustering**.
+
 Procedura initial clustering wygląda następująco:
+
 Mając daną list gridów, aktualizujemy ich gęstość.
 
 Odpowiednio gęste gridy są przydzielane do klastrów.
