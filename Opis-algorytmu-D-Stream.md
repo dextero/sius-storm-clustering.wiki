@@ -20,4 +20,17 @@ Wszystkie kroki są wykonywane do czasu aż gridy przestaną zmieniać klastry.
 
 Adjust clustering jest krokiem wykonywanym po initial clustering. Jego procedura wygląda w następujący sposób:
 
-Ponownie aktualizowana jest 
+Ponownie aktualizowana jest gęstość we wszystkich gridach.
+Następnie iterujemy po wszystkich tych gridach, które w we wcześniejszym wywołaniu algorytmu adjust clustering uległy zmianie na gęste, rzadkie lub transitional.
+
+Jeśli grid jest rzadki, to zostaje usunięty z klastra i oznaczany jako NO_CLASS. 
+W takim wypadku może się zdarzyć, że klaster zostanie rozszczepiony na dwa nowe klastry.
+
+Jeśli grid g jest gęsty, to wśród wszystkich sąsiadów tego grida szukamy takiego, który znajduje się w największym klastrze. Jeśli ten znaleziony grid h też gęsty, to:
+
+* Jeśli g jest oznaczony jako NO_CLASS to zostaje oznaczony jako dodany do klastra grida h. 
+* Jeśli g znajduje się w klastrze c, a c jest większy od klastra grida h, to elementy klastra, w którym znajduje się grid h, są dodawane do klastra lub odwrotnie.
+
+Jeśli grid he nie jest gęsty, a jest transitional, to
+
+
