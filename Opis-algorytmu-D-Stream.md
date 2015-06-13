@@ -6,9 +6,12 @@ Jeśli dany grid ma wystarczająco dużą gęstość, trafia do określonego kla
 
 W algorytmie D-Stream można wydzielić dwie ważne części klasteryzacji: **initial clustering** i **adjust clustering**.
 Procedura initial clustering wygląda następująco:
-Mając daną list gridów, aktualizujemy ich gęstość
-Odpowiednio gęste gridy są przydzielane do klastrów
+Mając daną list gridów, aktualizujemy ich gęstość.
+
+Odpowiednio gęste gridy są przydzielane do klastrów.
+
 Następnie dla każdego klastra c iterujemy po wszystkich gridach zewnętrznych (grid zewnętrzny to taki, który nie ma sąsiadów znajdujących się w każdym wymiarze wokół niego) i jeśli dany grid sąsiadujący znajduje się w innym klastrze c' i rozmiar tego klastra jest większy niż rozmiar klastra c, to wtedy wszystkie gridy z klastra c trafiają do klasta c'. W przeciwnym wypadku to klaster c jest wzbogacany o gridy z c'. 
+
 Jeśli natomiast znaleziony grid nie należy do klastra c', a jest gridem typu transitional (oznacza to, że jest to grid z gęstością zbyt małą, by był klastrem gęstym i wystarczająco dużą, by nie był uznany za grid rzadki), to wtedy taki grid jest dodawany do klastra c.
 
 
