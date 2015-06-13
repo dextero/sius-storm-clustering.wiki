@@ -16,4 +16,8 @@ Następnie dla każdego klastra c iterujemy po wszystkich gridach zewnętrznych 
 
 Jeśli natomiast znaleziony grid nie należy do klastra c', a jest gridem typu transitional (oznacza to, że jest to grid z gęstością zbyt małą, by był klastrem gęstym i wystarczająco dużą, by nie był uznany za grid rzadki), to wtedy taki grid jest dodawany do klastra c.
 
+Wszystkie kroki są wykonywane do czasu aż gridy przestaną zmieniać klastry.
 
+Adjust clustering jest krokiem wykonywanym po initial clustering. Jego procedura wygląda w następujący sposób:
+
+Ponownie aktualizowana jest 
