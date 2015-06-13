@@ -2,4 +2,10 @@ D-Stream - algorytm klasteryzacji wykorzystujący pojęcie gęstości.
 
 Na początku działania algorytmu tworzona jest lista gridów zwanych density grids. W każdym kroku czasowym d-wymiarowy (w naszym przypadku są to dwa wymiary) zestaw danych, które są przydzielane do odpowiednich gridów. Na podstawie danych, które znajdują się w gridzie w każdym kroku wyliczana jest jego gęstość i akutalizowana, gdy do grida trafią nowe dane.
 
-Jeśli dany grid ma wystarczająco dużą gęstość, trafia do określonego klastra, pozostałe, nieprzydzielone z powodu zbyt małej gęstości grid są oznaczane jako NO_CLASS. Grid może zostać także usunięty z klastra, jeśli po otrzymaniu nowych danych jego gęstość będzie zbyt mała.
+Jeśli dany grid ma wystarczająco dużą gęstość, trafia do określonego klastra, pozostałe, nieprzydzielone z powodu zbyt małej gęstości grid są oznaczane jako NO_CLASS. Grid może zostać także usunięty z klastra, jeśli po otrzymaniu nowych danych jego gęstość będzie zbyt mała. Gridy będące blisko siebie 
+
+W algorytmie D-Stream można wydzielić dwie ważne części klasteryzacji: initial clustering i adjust clustering.
+Procedura initial clustering wygląda następująco:
+Mając daną list gridów, aktualizujemy ich gęstość
+Odpowiednio gęste gridy są przydzielane do klastrów
+Następnie dla każdego klastra c iterujemy po wszystkich gridach zewnętrznych (grid zewnętrzny to taki, który nie ma sąsiadów znajdujących się w każdym wymiarze wokół niego) i jeśli dany grid sąsiadujący znajduje się w innym klastrze c' i rozmiar tego klastra jest większy niż rozmiar klastra c, to wtedy wszystkie gridy z klastra c trafiają do klasta c'. W przeciwnym wypadku to klaster c jest wzbogacany o gridy z c'. 
